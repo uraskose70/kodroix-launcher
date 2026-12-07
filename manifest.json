@@ -1,0 +1,14 @@
+{
+  "appName": "Kodroix Launcher",
+  "version": "1.0.0",
+  "serverIp": "oyna.kodroix.com",
+  "serverPort": 25565,
+  "mcVersion": "1.21",
+  "loader": "fabric",
+  "mods": [
+    "fabric-api",
+    "voicechat",
+    "sodium",
+    "lithium"
+  ]
+}
